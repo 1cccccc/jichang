@@ -88,7 +88,7 @@
 ## KTM Cloud
 [直达链接](https://ktmcloud.club/#/register?code=LeTP2A2A)
 
-![image-20260905150019088](README.assets/image-20260905150019088.png)
+![image-20261210102058028](./README.assets/image-20261210102058028.png)
 
 ---
 
@@ -142,7 +142,14 @@
 ---
 
 ## 月兔VPN（Tsuki）
-[直达链接](https://buddahs-temptation.win/tsuki)
+[直达链接](https://buddahs-temptation.win/tsuki/?ref=C294HD)
 
-![tsuki-price-2026-11-20](README.assets/tsuki-price-2026-11-20.png)
+![image-20261210102342734](./README.assets/image-20261210102342734.png)
 
+
+
+## 云起机场
+
+[直达链接](https://m.mingfeng-mall.xyz/?ref=JMTKSS)
+
+![image-20261210102609662](./README.assets/image-20261210102609662.png)
